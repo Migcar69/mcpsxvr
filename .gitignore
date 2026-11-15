@@ -1,0 +1,28 @@
+# --- the game: never in the repository (each player uses their own disc) ---
+*.bin
+*.cue
+*.iso
+*.img
+*.chd
+*.pbp
+extracted/
+*.st
+*.mcd
+ram_*.bin
+
+# --- build output ---
+build/
+build_dev/
+dist/
+__pycache__/
+
+# --- development material (reference images, downloaded models, captures, logs, personal settings) ---
+*.jpg
+*.jpeg
+*.webp
+*.png
+*.bmp
+*.glb
+*.log
+vr_options.ini
+palm_aim.txt
