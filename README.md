@@ -7,6 +7,8 @@ like, and cast spells from your hands where they point. Levels, creatures, spell
 > A fan project, not affiliated with or endorsed by Electronic Arts or Bullfrog Productions. "Magic Carpet" is a
 > trademark of its respective owners. This repository does **not** contain the game or any part of it.
 
+☕ **Enjoying this mod?** If you'd like to say thanks, you can buy me a coffee on [Ko-fi](https://ko-fi.com/migcar69). Every coffee keeps the next PS1 game coming to VR. Thank you!
+
 ## Requirements
 
 - **Your own copy of the game**: Magic Carpet, **European PAL release (SLES-00211)**, as a `.cue` + `.bin` disc image
